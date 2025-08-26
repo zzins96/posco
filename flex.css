@@ -1,0 +1,75 @@
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100px;
+    height: 90px;
+    background-color: #ff0;
+    text-align: center;
+    line-height: 90px;
+    font-size: 30px;
+    border: 1px solid black;
+}
+
+.container1 {
+    display: flex;
+    /* flex는 부모한테 줘야됨 */
+    flex-direction: column;
+    flex-direction: column-reverse;
+    /* 방향 반대로 가능 */
+    flex-direction: row-reverse;
+    flex-direction: row;
+    /* 반응형 스마트폰 사이즈 만들때 유용하게 쓰임 position 남발 금지 */
+    flex-wrap: wrap;
+    /* 사이즈가 오버되면 밑으로 떨어짐 */
+}
+
+.container2 {
+    margin: 50px 0;
+    display: flex;
+    background-color: lightcoral;
+    justify-content: center;
+    /* 위치를 가운데로 하고싶을때 쓰고 가로가 기본 설정이 아니라 flex-direciton 이 세로면 세로로 정렬이 됨 */
+    justify-content: flex-end;
+    /* 오른쪽 끝 */
+    justify-content: space-between;
+    /* 일정한 간격 주고싶을 때 */
+    justify-content: space-around;
+    /* 간격만큼의 반이 양쪽 끝에 위치 */
+    justify-content: space-evenly;
+    /* 양쪽끝이 간격이랑 동등함 */
+}
+
+.container3 {
+    display: flex;
+    height: 600px;
+    background-color: lightseagreen;
+    align-items: center;
+    /* 부모에서 가운데로 오게 함 */
+    align-items: flex-end;
+    /* 부모에서 가장 아래쪽으로 */
+}
+
+.container4 {
+    margin: 50px 0;
+    display: flex;
+    height: 600px;
+    background-color: orange;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    /* wrap 일때는 center가 안맞아서 align-content:center  써야됨 */
+    align-content:center;
+}
+
+.container5 {
+    height: 400px;
+    background-color: palevioletred;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
